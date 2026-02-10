@@ -1,0 +1,2 @@
+
+RAG\Scripts\Activate.ps1
